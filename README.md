@@ -14,7 +14,7 @@
 
 <img src="./Christian%20Bale%20American%20Psycho%20GIF%20by%20filmeditor.gif" width="600" alt="Patrick Bateman pointing" />
 <br/>
-<sub>Ayawg lihok, hapit na ko... mahuman ug push</sub>
+<sub>"Ayawg lihok, hapit na ko... mahuman ug push."</sub>
 
 </div>
 
@@ -24,10 +24,10 @@
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
-| **KuryentSee** | Electricity & utility monitoring / tracking system | `Web` `Mobile` `Cloud` |
+| **[KuryentSee](https://github.com/Pang-malakasan/KuryentSee)** | Electricity & utility mapping and monitoring web app | `TypeScript` `HTML` |
 | **[HRIS](https://github.com/KM100-OJT/HRIS)** | Multi-entity human resource management & employee workflow system | `PHP` `Blade` `Docker` `MySQL` |
 | **[IMS](https://github.com/KM100-OJT/IMS)** | Room-based IT & networking asset inventory management system with Excel export | `TypeScript` `JavaScript` `PostgreSQL` `Vercel` |
-| **MacroSync** | AI-driven food recognition & personalized diet recommendation app | `React Native` `FastAPI` `Supabase` |
+| **[MacroSync](https://github.com/kyu-BAI/MacroSync)** | AI-powered fitness & nutrition tracking mobile app | `React Native` `Expo` `FastAPI` `Supabase` |
 
 ---
 
