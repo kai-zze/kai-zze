@@ -12,9 +12,9 @@
 
 <br/><br/>
 
-<img src="./Christian%20Bale%20American%20Psycho%20GIF%20by%20filmeditor.gif" width="420" alt="Patrick Bateman pointing" />
+<img src="./Christian%20Bale%20American%20Psycho%20GIF%20by%20filmeditor.gif" width="600" alt="Patrick Bateman pointing" />
 <br/>
-<sub>Ayawg lihok, hapit na ko... mahuman ug push</sub>
+<sub>"Ayawg lihok, hapit na ko... mahuman ug push."</sub>
 
 </div>
 
