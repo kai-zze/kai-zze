@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header / Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1300&color=7AA2F7&center=true&vCenter=true&width=960&lines=Bob+Kaizer+Alap-ap;Full-Stack+Web+%26+Mobile+Developer;Designing+%26+Building+Scalable+Systems;UI+Design+%7C+Backend+Architecture+%7C+Networking" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1300&color=7AA2F7&center=true&vCenter=true&width=1100&height=65&lines=Bob+Kaizer+Alap-ap;Full-Stack+Web+%26+Mobile+Developer;Designing+%26+Building+Scalable+Systems;UI+Design+%7C+Backend+Architecture+%7C+Networking" alt="Typing SVG" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 <img src="./Christian%20Bale%20American%20Psycho%20GIF%20by%20filmeditor.gif" width="600" alt="Patrick Bateman pointing" />
 <br/>
-<sub>"Ayawg lihok, hapit na ko... mahuman ug push."</sub>
+<sub>Ayawg lihok, hapit na ko... mahuman ug push</sub>
 
 </div>
 
