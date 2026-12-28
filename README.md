@@ -25,8 +25,8 @@
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
 | **KuryentSee** | Electricity & utility monitoring / tracking system | `Web` `Mobile` `Cloud` |
-| **HRIS** | Multi-entity human resource management & employee workflow system | `Laravel` `Filament` `MySQL` |
-| **IMS** | Room-based IT & networking asset inventory management system with Excel export | `Laravel` `Filament` `MySQL` |
+| **[HRIS](https://github.com/KM100-OJT/HRIS)** | Multi-entity human resource management & employee workflow system | `PHP` `Blade` `Docker` `MySQL` |
+| **[IMS](https://github.com/KM100-OJT/IMS)** | Room-based IT & networking asset inventory management system with Excel export | `TypeScript` `JavaScript` `PostgreSQL` `Vercel` |
 | **MacroSync** | AI-driven food recognition & personalized diet recommendation app | `React Native` `FastAPI` `Supabase` |
 
 ---
