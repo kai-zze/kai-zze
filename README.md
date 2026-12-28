@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header / Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1100&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Kaizer+(kai-zze);Full-Stack+Web+%26+Mobile+Builder;Vibe+Coding+Ideas+Into+Shipping+Apps;BSIT+%7C+Laravel+%26+React+Native" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1300&color=7AA2F7&center=true&vCenter=true&width=720&lines=Bob+Kaizer+Alap-ap;Full-Stack+Web+%26+Mobile+Developer;Designing+%26+Building+Scalable+Systems;UI+Design+%7C+Backend+Architecture+%7C+Networking" alt="Typing SVG" />
 
 <br/>
 
@@ -16,10 +16,21 @@
 
 ## 🧠 About Me
 
-- 🔭 Building a **multi-entity HRIS & IT Asset Inventory System** with Laravel, Filament & MySQL
-- ⚡ **Vibe coding** prototypes fast at 2–4 AM, then tightening the architecture, edge cases, and UI
-- 📱 Shipping web & mobile apps like **MacroSync** (React Native, FastAPI, Supabase) and **BogoPulse**
-- 🌱 Exploring **Three.js / React Three Fiber**, clean flat-UI systems, and networking/CSS fundamentals
+- 🔭 Currently building a **multi-entity HRIS & IT Asset Inventory System** with Laravel, Filament & MySQL
+- 📱 Creator of **MacroSync** (AI food recognition & diet recommendation app) and **BogoPulse** (LGU advisory aggregator)
+- 🌱 Exploring **Three.js / React Three Fiber**, flat-UI minimalist design systems, and networking fundamentals
+- 💬 Ask me about web & mobile development, UI design, backend architecture, or Computer Systems Servicing
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **Multi-Entity HRIS & IMS** | HR management & room-based IT asset inventory system with Excel export | `Laravel` `Filament` `MySQL` |
+| **MacroSync** | AI-driven food recognition & personalized diet recommendation app | `React Native` `FastAPI` `Supabase` |
+| **BogoPulse** | Automated aggregator for official City of Bogo announcements | `Laravel` `PHP` `MySQL` |
+| **BaiTime** | Collaborative web presentation timer with shared speaker sub-timers | `React` `Vite` `Tailwind CSS` |
 
 ---
 
@@ -68,16 +79,16 @@
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.shion.dev/api?username=kai-zze&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=kai-zze&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api?username=kai-zze&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=kai-zze&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </p>
 
 <img src="https://streak-stats.demolab.com/?user=kai-zze&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kai-zze&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-
 </div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/>
+
+<div align="center">
+  <sub>Bob Kaizer Alap-ap • <a href="https://github.com/kai-zze">kai-zze</a></sub>
+</div>
